@@ -1,0 +1,9 @@
+{
+  "nemotron-3.5-lightning:30b": "Retain \u2014 role winner but promotion gate not met",
+  "qwen3.8:27b": "Seven-day trial candidate",
+  "nemotron-3-nano:30b": "Removal candidate after successful seven-day trial",
+  "qwen3.5:35b": "Retain",
+  "nemotron3:33b": "Retain \u2014 vision winner; no replacement gate defined",
+  "qwen3.5:27b": "Retain",
+  "qwen3.5:9b": "Retain"
+}

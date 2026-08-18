@@ -1,0 +1,140 @@
+[
+  {
+    "name": "nemotron-3.5-lightning:30b",
+    "digest": "e7a64ff15fb174c42b4f463e5c888c4f2c7b9cabf9e8d65a1c0874405426c1b2",
+    "size": 25430749387,
+    "modified_at": "2026-08-18T14:06:56.49683225-04:00",
+    "details": {
+      "format": "gguf",
+      "family": "nemotron_h_moe",
+      "parameter_size": "32.9B",
+      "quantization_level": "Q4_K_M"
+    },
+    "context_length": 1048576,
+    "parameter_count": 32913266240,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  },
+  {
+    "name": "qwen3.8:27b",
+    "digest": "22130167c4c20e20c7b71454612966ca8e8171e9b3cc8ab6ce8aa6cbfec79643",
+    "size": 17741872154,
+    "modified_at": "2026-08-18T13:26:32.371604921-04:00",
+    "details": {
+      "format": "gguf",
+      "family": "qwen35",
+      "parameter_size": "27.3B",
+      "quantization_level": "Q4_K_M"
+    },
+    "context_length": 262144,
+    "parameter_count": 27320697856,
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  {
+    "name": "nemotron-3-nano:30b",
+    "digest": "b725f11174073334edd0c2ff396b8d4e66d7dab22a5a63717ccad5a08a270cf1",
+    "size": 24271934866,
+    "modified_at": "2026-08-18T09:57:40.036456028-04:00",
+    "details": {
+      "format": "gguf",
+      "family": "nemotron_h_moe",
+      "parameter_size": "31.6B",
+      "quantization_level": "Q4_K_M"
+    },
+    "context_length": 1048576,
+    "parameter_count": 31577940288,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  },
+  {
+    "name": "qwen3.5:35b",
+    "digest": "3460ffeede5453ead027dbd2f821b12ad0aa3de54630971993babdb2165221f7",
+    "size": 23869191742,
+    "modified_at": "2026-08-18T09:57:40.580472593-04:00",
+    "details": {
+      "format": "gguf",
+      "family": "qwen35moe",
+      "parameter_size": "36.0B",
+      "quantization_level": "Q4_K_M"
+    },
+    "context_length": 262144,
+    "parameter_count": 35951822704,
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  {
+    "name": "nemotron3:33b",
+    "digest": "f6d8b7ff496ccc53429cc480ad53971d522b443ee4a5aa58a6da49e57acf42cf",
+    "size": 27638631632,
+    "modified_at": "2026-08-18T09:57:40.33046498-04:00",
+    "details": {
+      "format": "gguf",
+      "family": "nemotron_h_omni",
+      "parameter_size": "33.0B",
+      "quantization_level": "Q4_K_M"
+    },
+    "context_length": 131072,
+    "parameter_count": 33013666128,
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  {
+    "name": "qwen3.5:27b",
+    "digest": "7653528ba5cba4dd8e19da24aaddc7f4d0b5ecd93571c0825dfd4137958ec06e",
+    "size": 17420432728,
+    "modified_at": "2026-08-18T09:57:39.782448292-04:00",
+    "details": {
+      "format": "gguf",
+      "family": "qwen35",
+      "parameter_size": "27.8B",
+      "quantization_level": "Q4_K_M"
+    },
+    "context_length": 262144,
+    "parameter_count": 27781427952,
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  {
+    "name": "qwen3.5:9b",
+    "digest": "6488c96fa5faab64bb65cbd30d4289e20e6130ef535a93ef9a49f42eda893ea7",
+    "size": 6594474711,
+    "modified_at": "2026-08-18T09:56:34.647455197-04:00",
+    "details": {
+      "format": "gguf",
+      "family": "qwen35",
+      "parameter_size": "9.7B",
+      "quantization_level": "Q4_K_M"
+    },
+    "context_length": 262144,
+    "parameter_count": 9653104368,
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  }
+]

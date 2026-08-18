@@ -1,0 +1,21 @@
+# Raw trial data (never commit)
+results/raw-trials.jsonl
+
+# Checkpoint / temp
+checkpoint/
+temp/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# Internal / secrets
+internal/
+.env
+
+# Codegen logs
+codegen-*.log
+
+# NOTE: sanitized results (results/results.json, results/report.md)
+# and docs (README.md, CODEGEN.md, LICENSE) are NOT ignored.

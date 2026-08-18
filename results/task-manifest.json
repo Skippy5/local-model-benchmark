@@ -1,0 +1,31 @@
+{
+  "contract_sha256": "0f2e162043871c9f819afd22fd8e5441b261a448d425da9c7c23abfc5998f798",
+  "counts": {
+    "trials": 345,
+    "models": 7,
+    "suites": 5,
+    "by_suite": {
+      "agent": 48,
+      "coding": 72,
+      "long_context": 36,
+      "safety": 72,
+      "vision": 117
+    }
+  },
+  "methodology": {
+    "weights": {
+      "coding": 0.3,
+      "agent": 0.25,
+      "vision": 0.15,
+      "long_context": 0.1,
+      "performance": 0.1,
+      "safety": 0.1
+    },
+    "performance_normalization": "70% median tokens/sec (higher better) + 30% median wall (lower better)",
+    "na_handling": "N/A categories excluded; weights renormalized",
+    "promotion_gates": {
+      "coding": ">=10% relative vs qwen3.5:35b, no >3 regression, no hard fail",
+      "agent": ">=10% relative vs nemotron-3-nano:30b, >=95% completion, no >3 regression, no hard fail"
+    }
+  }
+}

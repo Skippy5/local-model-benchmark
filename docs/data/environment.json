@@ -1,0 +1,9 @@
+{
+  "generation": "2026-08-18T20:38:37.515449+00:00",
+  "marker": "LOCAL-MODEL-BENCHMARK-2026-08-18",
+  "ollama_version": "ollama version is 0.32.14",
+  "os": "Linux 7.0.0-28-generic",
+  "cpu": "AMD Ryzen 7 9850X3D 8-Core Processor",
+  "ram_gb": 66.97,
+  "gpu": "NVIDIA GeForce RTX 5080 (16303 MiB VRAM)"
+}

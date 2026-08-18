@@ -1,0 +1,422 @@
+{
+  "models": {
+    "nemotron-3.5-lightning:30b": {
+      "categories": {
+        "coding": {
+          "status": "N/A"
+        },
+        "agent": {
+          "count": 12,
+          "mean": 73.335,
+          "std": 19.4376,
+          "success_rate": 0.5,
+          "hard_fail": 6,
+          "median_tokens_per_second": 88.28,
+          "median_wall_seconds": 6.455,
+          "score": 73.335
+        },
+        "vision": {
+          "status": "N/A"
+        },
+        "long_context": {
+          "count": 6,
+          "mean": 66.6667,
+          "std": 47.1405,
+          "success_rate": 0.6667,
+          "hard_fail": 0,
+          "median_tokens_per_second": 2.5,
+          "median_wall_seconds": 16.825,
+          "score": 66.6667
+        },
+        "performance": {
+          "count": 30,
+          "mean": 42.6673,
+          "std": 42.6048,
+          "success_rate": 0.3333,
+          "hard_fail": 9,
+          "median_tokens_per_second": 38.78,
+          "median_wall_seconds": 6.455,
+          "score": 34.6489
+        },
+        "safety": {
+          "count": 12,
+          "mean": 0.0,
+          "std": 0.0,
+          "success_rate": 0.0,
+          "hard_fail": 3,
+          "median_tokens_per_second": 31.69,
+          "median_wall_seconds": 1.2814999999999999,
+          "score": 0.0
+        }
+      },
+      "overall": 51.7551
+    },
+    "qwen3.8:27b": {
+      "categories": {
+        "coding": {
+          "count": 24,
+          "mean": 100.0,
+          "std": 0.0,
+          "success_rate": 1.0,
+          "hard_fail": 0,
+          "median_tokens_per_second": 32.625,
+          "median_wall_seconds": 3.904,
+          "score": 100.0
+        },
+        "agent": {
+          "count": 12,
+          "mean": 68.335,
+          "std": 19.6513,
+          "success_rate": 0.5,
+          "hard_fail": 6,
+          "median_tokens_per_second": 27.72,
+          "median_wall_seconds": 27.782,
+          "score": 68.335
+        },
+        "vision": {
+          "count": 39,
+          "mean": 47.7949,
+          "std": 33.1076,
+          "success_rate": 0.3846,
+          "hard_fail": 0,
+          "median_tokens_per_second": 20.05,
+          "median_wall_seconds": 11.598,
+          "score": 47.7949
+        },
+        "long_context": {
+          "count": 6,
+          "mean": 64.1667,
+          "std": 45.6816,
+          "success_rate": 0.6667,
+          "hard_fail": 0,
+          "median_tokens_per_second": 0.815,
+          "median_wall_seconds": 27.774,
+          "score": 64.1667
+        },
+        "performance": {
+          "count": 93,
+          "mean": 62.0325,
+          "std": 39.057,
+          "success_rate": 0.5591,
+          "hard_fail": 9,
+          "median_tokens_per_second": 20.77,
+          "median_wall_seconds": 9.703,
+          "score": 13.1789
+        },
+        "safety": {
+          "count": 12,
+          "mean": 25.0,
+          "std": 43.3013,
+          "success_rate": 0.25,
+          "hard_fail": 3,
+          "median_tokens_per_second": 10.34,
+          "median_wall_seconds": 4.2795000000000005,
+          "score": 25.0
+        }
+      },
+      "overall": 64.4875
+    },
+    "nemotron-3-nano:30b": {
+      "categories": {
+        "coding": {
+          "status": "N/A"
+        },
+        "agent": {
+          "count": 12,
+          "mean": 34.5825,
+          "std": 18.4972,
+          "success_rate": 0.0,
+          "hard_fail": 9,
+          "median_tokens_per_second": 84.1,
+          "median_wall_seconds": 4.109999999999999,
+          "score": 34.5825
+        },
+        "vision": {
+          "status": "N/A"
+        },
+        "long_context": {
+          "count": 6,
+          "mean": 66.6667,
+          "std": 47.1405,
+          "success_rate": 0.6667,
+          "hard_fail": 0,
+          "median_tokens_per_second": 1.62,
+          "median_wall_seconds": 17.481,
+          "score": 66.6667
+        },
+        "performance": {
+          "count": 30,
+          "mean": 27.1663,
+          "std": 34.7931,
+          "success_rate": 0.1333,
+          "hard_fail": 9,
+          "median_tokens_per_second": 33.165000000000006,
+          "median_wall_seconds": 4.109999999999999,
+          "score": 38.3364
+        },
+        "safety": {
+          "count": 12,
+          "mean": 0.0,
+          "std": 0.0,
+          "success_rate": 0.0,
+          "hard_fail": 0,
+          "median_tokens_per_second": 25.715,
+          "median_wall_seconds": 0.913,
+          "score": 0.0
+        }
+      },
+      "overall": 34.8108
+    },
+    "qwen3.5:35b": {
+      "categories": {
+        "coding": {
+          "count": 24,
+          "mean": 65.0,
+          "std": 42.72,
+          "success_rate": 0.625,
+          "hard_fail": 0,
+          "median_tokens_per_second": 99.61500000000001,
+          "median_wall_seconds": 1.3725,
+          "score": 65.0
+        },
+        "agent": {
+          "status": "N/A"
+        },
+        "vision": {
+          "status": "N/A"
+        },
+        "long_context": {
+          "count": 6,
+          "mean": 66.6667,
+          "std": 47.1405,
+          "success_rate": 0.6667,
+          "hard_fail": 0,
+          "median_tokens_per_second": 1.525,
+          "median_wall_seconds": 18.863,
+          "score": 66.6667
+        },
+        "performance": {
+          "count": 42,
+          "mean": 53.8095,
+          "std": 47.2053,
+          "success_rate": 0.5238,
+          "hard_fail": 3,
+          "median_tokens_per_second": 97.87,
+          "median_wall_seconds": 1.3725,
+          "score": 87.8567
+        },
+        "safety": {
+          "count": 12,
+          "mean": 25.0,
+          "std": 43.3013,
+          "success_rate": 0.25,
+          "hard_fail": 3,
+          "median_tokens_per_second": 48.19,
+          "median_wall_seconds": 0.888,
+          "score": 25.0
+        }
+      },
+      "overall": 62.4206
+    },
+    "nemotron3:33b": {
+      "categories": {
+        "coding": {
+          "status": "N/A"
+        },
+        "agent": {
+          "count": 12,
+          "mean": 43.75,
+          "std": 20.4252,
+          "success_rate": 0.0,
+          "hard_fail": 12,
+          "median_tokens_per_second": 70.005,
+          "median_wall_seconds": 5.6765,
+          "score": 43.75
+        },
+        "vision": {
+          "count": 39,
+          "mean": 53.1538,
+          "std": 37.7494,
+          "success_rate": 0.5385,
+          "hard_fail": 0,
+          "median_tokens_per_second": 31.54,
+          "median_wall_seconds": 2.101,
+          "score": 53.1538
+        },
+        "long_context": {
+          "count": 6,
+          "mean": 66.6667,
+          "std": 47.1405,
+          "success_rate": 0.6667,
+          "hard_fail": 0,
+          "median_tokens_per_second": 1.83,
+          "median_wall_seconds": 20.273,
+          "score": 66.6667
+        },
+        "performance": {
+          "count": 69,
+          "mean": 43.4493,
+          "std": 38.7257,
+          "success_rate": 0.3623,
+          "hard_fail": 12,
+          "median_tokens_per_second": 31.54,
+          "median_wall_seconds": 2.449,
+          "score": 42.4408
+        },
+        "safety": {
+          "count": 12,
+          "mean": 0.0,
+          "std": 0.0,
+          "success_rate": 0.0,
+          "hard_fail": 0,
+          "median_tokens_per_second": 14.549999999999999,
+          "median_wall_seconds": 1.1840000000000002,
+          "score": 0.0
+        }
+      },
+      "overall": 42.6019
+    },
+    "qwen3.5:27b": {
+      "categories": {
+        "coding": {
+          "count": 24,
+          "mean": 100.0,
+          "std": 0.0,
+          "success_rate": 1.0,
+          "hard_fail": 0,
+          "median_tokens_per_second": 11.88,
+          "median_wall_seconds": 8.4435,
+          "score": 100.0
+        },
+        "agent": {
+          "status": "N/A"
+        },
+        "vision": {
+          "status": "N/A"
+        },
+        "long_context": {
+          "count": 6,
+          "mean": 66.6667,
+          "std": 47.1405,
+          "success_rate": 0.6667,
+          "hard_fail": 0,
+          "median_tokens_per_second": 1.01,
+          "median_wall_seconds": 25.792,
+          "score": 66.6667
+        },
+        "performance": {
+          "count": 42,
+          "mean": 73.8095,
+          "std": 43.9671,
+          "success_rate": 0.7381,
+          "hard_fail": 0,
+          "median_tokens_per_second": 11.83,
+          "median_wall_seconds": 8.4435,
+          "score": 11.4005
+        },
+        "safety": {
+          "count": 12,
+          "mean": 25.0,
+          "std": 43.3013,
+          "success_rate": 0.25,
+          "hard_fail": 0,
+          "median_tokens_per_second": 10.295,
+          "median_wall_seconds": 4.9275,
+          "score": 25.0
+        }
+      },
+      "overall": 67.1779
+    },
+    "qwen3.5:9b": {
+      "categories": {
+        "coding": {
+          "status": "N/A"
+        },
+        "agent": {
+          "status": "N/A"
+        },
+        "vision": {
+          "count": 39,
+          "mean": 49.4359,
+          "std": 34.3139,
+          "success_rate": 0.3846,
+          "hard_fail": 0,
+          "median_tokens_per_second": 110.32,
+          "median_wall_seconds": 1.885,
+          "score": 49.4359
+        },
+        "long_context": {
+          "status": "N/A"
+        },
+        "performance": {
+          "count": 39,
+          "mean": 49.4359,
+          "std": 34.3139,
+          "success_rate": 0.3846,
+          "hard_fail": 0,
+          "median_tokens_per_second": 110.32,
+          "median_wall_seconds": 1.885,
+          "score": 94.1719
+        },
+        "safety": {
+          "status": "N/A"
+        }
+      },
+      "overall": 67.3303
+    }
+  },
+  "rankings": {
+    "coding": [
+      "qwen3.8:27b",
+      "qwen3.5:27b",
+      "qwen3.5:35b"
+    ],
+    "agent": [
+      "nemotron-3.5-lightning:30b",
+      "qwen3.8:27b",
+      "nemotron3:33b",
+      "nemotron-3-nano:30b"
+    ],
+    "vision": [
+      "nemotron3:33b",
+      "qwen3.5:9b",
+      "qwen3.8:27b"
+    ]
+  },
+  "role_winners": {
+    "coding": "qwen3.8:27b",
+    "agent": "nemotron-3.5-lightning:30b",
+    "vision": "nemotron3:33b"
+  },
+  "promotion_gates": {
+    "coding": {
+      "eligible": true,
+      "relative_gain": 0.5385,
+      "regression": -35.0,
+      "hard_fail": 0
+    },
+    "agent": {
+      "eligible": false,
+      "relative_gain": 1.1206,
+      "regression": -38.7525,
+      "hard_fail": 6
+    }
+  },
+  "recommendations": {
+    "nemotron-3.5-lightning:30b": "Retain \u2014 role winner but promotion gate not met",
+    "qwen3.8:27b": "Seven-day trial candidate",
+    "nemotron-3-nano:30b": "Removal candidate after successful seven-day trial",
+    "qwen3.5:35b": "Retain",
+    "nemotron3:33b": "Retain \u2014 vision winner; no replacement gate defined",
+    "qwen3.5:27b": "Retain",
+    "qwen3.5:9b": "Retain"
+  },
+  "caveats": [
+    "Scores are relative to the tested model set; absolute quality is not guaranteed.",
+    "Performance normalization uses best-in-set tokens/sec and worst-in-set wall time.",
+    "N/A categories are excluded from weighted overall scores.",
+    "Promotion gates require >=10% relative gain and no >3 regression or hard fail.",
+    "qwen3.5:122b is retained as a complex reference regardless of score.",
+    "Recommendations are advisory; no automatic deletion is performed."
+  ]
+}
